@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurore — Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== DARK MODE TOGGLE ===================== -->
+  <input type="checkbox" id="theme-toggle" class="theme-checkbox" />
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Aurore</span>
+      </a>
+
+      <!-- Hamburger (CSS-only) -->
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox" />
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reservations" class="nav-link">Reservations</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <label for="theme-toggle" class="theme-btn" title="Toggle dark/light mode">
+            <span class="theme-icon-dark">☾</span>
+            <span class="theme-icon-light">☀</span>
+          </label>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2008 · Paris & Milan</p>
+      <h1 class="hero-heading">
+        Where Every Dish<br />
+        <em>Tells a Story</em>
+      </h1>
+      <p class="hero-sub">Seasonally driven cuisine inspired by European tradition,<br />reimagined with modern artistry.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#reservations" class="btn btn-outline">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== INTRO STRIP ===================== -->
+  <section class="intro-strip">
+    <div class="strip-item">
+      <span class="strip-icon">✦</span>
+      <span>Michelin Star Restaurant</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">✦</span>
+      <span>Farm-to-Table Ingredients</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">✦</span>
+      <span>Private Dining Available</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">✦</span>
+      <span>Award-Winning Sommelier</span>
+    </div>
+  </section>
+
+  <!-- ===================== MENU SECTION ===================== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Curated for You</p>
+        <h2 class="section-title">Our Signature Menu</h2>
+        <p class="section-desc">Each dish is crafted with seasonal ingredients sourced from our trusted local partners.</p>
+      </div>
+
+      <!-- STARTERS -->
+      <div class="menu-category">
+        <h3 class="category-title"><span>Starters</span></h3>
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=600&q=80" alt="Burrata" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Heirloom Burrata</h4>
+                <span class="price">$18</span>
+              </div>
+              <p>Creamy burrata with roasted heirloom tomatoes, aged balsamic, and fresh basil oil.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Tartare" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Beef Tartare</h4>
+                <span class="price">$24</span>
+              </div>
+              <p>Hand-cut prime beef with capers, shallots, Dijon aioli, and a quail egg yolk.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600&q=80" alt="Soup" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Bisque du Jour</h4>
+                <span class="price">$16</span>
+              </div>
+              <p>Velvety lobster bisque finished with crème fraîche, chives, and smoked paprika oil.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- MAIN COURSE -->
+      <div class="menu-category">
+        <h3 class="category-title"><span>Main Course</span></h3>
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Duck" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Confit Duck Leg</h4>
+                <span class="price">$42</span>
+              </div>
+              <p>Slow-braised duck with cherry reduction, root vegetable gratin, and wilted greens.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Salmon" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Atlantic Salmon</h4>
+                <span class="price">$38</span>
+              </div>
+              <p>Pan-seared salmon with lemon beurre blanc, asparagus, and herb-scented pearl couscous.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Wagyu" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Wagyu Striploin</h4>
+                <span class="price">$68</span>
+              </div>
+              <p>A5 wagyu with truffle butter, smoked potato purée, and a rich Bordelaise jus.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-category">
+        <h3 class="category-title"><span>Desserts</span></h3>
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Soufflé" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Chocolate Soufflé</h4>
+                <span class="price">$16</span>
+              </div>
+              <p>Warm valrhona chocolate soufflé with vanilla bean crème anglaise and gold leaf.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80" alt="Crème Brûlée" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Crème Brûlée</h4>
+                <span class="price">$14</span>
+              </div>
+              <p>Classic French custard, torched to perfection, with lavender sugar and fresh berries.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80" alt="Tart" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Lemon Tart Moderne</h4>
+                <span class="price">$13</span>
+              </div>
+              <p>Silky lemon curd in a buttery shell, topped with Italian meringue and citrus zest.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-category">
+        <h3 class="category-title"><span>Drinks</span></h3>
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&q=80" alt="Wine" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Reserve Wine List</h4>
+                <span class="price">from $18</span>
+              </div>
+              <p>Curated selections from Burgundy, Tuscany, and Napa Valley by our in-house sommelier.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80" alt="Cocktail" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Signature Cocktails</h4>
+                <span class="price">$22</span>
+              </div>
+              <p>Artisanal cocktails crafted with house-infused spirits, fresh herbs, and seasonal fruits.</p>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=80" alt="Tea" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h4>Ceremonial Tea Service</h4>
+                <span class="price">$12</span>
+              </div>
+              <p>Single-origin loose-leaf teas and herbal blends, served with house-baked madeleines.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY SECTION ===================== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Visual Stories</p>
+        <h2 class="section-title">Inside Aurore</h2>
+        <p class="section-desc">A glimpse into our kitchen, our craft, and the moments we create together.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-tall">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Plated dish" loading="lazy" />
+          <div class="gallery-caption">The Art of Plating</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Chef at work" loading="lazy" />
+          <div class="gallery-caption">Our Kitchen</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Dining room" loading="lazy" />
+          <div class="gallery-caption">The Dining Room</div>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?w=900&q=80" alt="Elegant table" loading="lazy" />
+          <div class="gallery-caption">Tableside Elegance</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=600&q=80" alt="Dessert" loading="lazy" />
+          <div class="gallery-caption">Pastry Craft</div>
+        </div>
+        <div class="gallery-item gallery-tall">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Bar" loading="lazy" />
+          <div class="gallery-caption">The Cellar Bar</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Ingredients" loading="lazy" />
+          <div class="gallery-caption">Seasonal Ingredients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESERVATIONS SECTION ===================== -->
+  <section class="reservations" id="reservations">
+    <div class="reservation-bg"></div>
+    <div class="container reservation-container">
+      <div class="reservation-left">
+        <p class="section-eyebrow">Reserve Your Experience</p>
+        <h2 class="section-title light">Book a Table</h2>
+        <p class="reservation-desc">
+          We accept reservations up to 60 days in advance. For parties larger than 8, please contact us directly for private dining arrangements.
+        </p>
+        <ul class="reservation-info">
+          <li>
+            <span class="ri-icon">⏱</span>
+            <div>
+              <strong>Lunch Service</strong>
+              <span>12:00 PM – 3:00 PM</span>
+            </div>
+          </li>
+          <li>
+            <span class="ri-icon">⏱</span>
+            <div>
+              <strong>Dinner Service</strong>
+              <span>6:00 PM – 11:00 PM</span>
+            </div>
+          </li>
+          <li>
+            <span class="ri-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <span>14 Rue Saint-Honoré, Paris</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reservation-right">
+        <div class="glass-form">
+          <form class="res-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" name="name" placeholder="Jean Dupont" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+              </div>
+              <div class="form-group">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests">
+                  <option value="">Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" />
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time</label>
+                <select id="time" name="time">
+                  <option value="">Select time</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>6:00 PM</option>
+                  <option>6:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label for="message">Special Requests</label>
+              <textarea id="message" name="message" rows="3" placeholder="Dietary restrictions, anniversary celebration, specific seating preference…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS SECTION ===================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What Guests Say</p>
+        <h2 class="section-title">Moments Remembered</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "Aurore is one of those rare places where every element — the food, the service, the atmosphere — conspires to create something truly unforgettable. The wagyu was transcendent."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">SC</div>
+            <div>
+              <strong>Sophie C.</strong>
+              <span>Food Critic, Le Monde</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-featured">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "We celebrated our 10th anniversary here, and it was perfect in every way. The sommelier's wine pairing was inspired, and the chocolate soufflé had us speechless. We'll be back every year."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">MB</div>
+            <div>
+              <strong>Marc & Béatrice</strong>
+              <span>Anniversary Dinner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>
+            "A masterclass in modern French cuisine. The tasting menu is a journey — each course thoughtfully connected to the next. This is what fine dining should always feel like."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">JR</div>
+            <div>
+              <strong>James R.</strong>
+              <span>Michelin Guide Contributor</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-col footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">✦</span> Aurore
+          </div>
+          <p class="footer-tagline">Where Every Dish Tells a Story.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TripAdvisor">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>14 Rue Saint-Honoré<br />75001 Paris, France</li>
+            <li><a href="tel:+33140001234">+33 1 40 00 12 34</a></li>
+            <li><a href="mailto:hello@aurore.restaurant">hello@aurore.restaurant</a></li>
+          </ul>
+          <h4 style="margin-top: 1.5rem;">Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Mon – Fri</span><span>12pm – 11pm</span></li>
+            <li><span>Saturday</span><span>11am – 11pm</span></li>
+            <li><span>Sunday</span><span>11am – 9pm</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>The Newsletter</h4>
+          <p class="newsletter-desc">Seasonal menus, exclusive events, and stories from our kitchen — delivered with care.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Your email address" aria-label="Newsletter email" />
+            <button type="button" class="newsletter-btn">→</button>
+          </div>
+          <p class="newsletter-note">We respect your privacy. Unsubscribe any time.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Aurore Restaurant. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating reserve button -->
+  <a href="#reservations" class="floating-btn" aria-label="Book a table">Book a Table</a>
+
+</body>
+</html>
